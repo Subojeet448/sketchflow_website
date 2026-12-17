@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>sketchFlow – APK Download</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<div id="intro">
+  <img class="mascot" src="images/mascot.jpg" alt="Cute cartoon drawing in a bear hood">
+  <svg viewBox="0 0 220 90" aria-hidden="true"><path d="M10 60C40 5 70 5 70 45S40 80 75 62s40-50 58-30-20 50 12 38 35-45 65-40"/></svg>
+  <h1>sketchFlow</h1>
+  <p>Pick a photo and watch it draw itself.</p>
+  <button id="enter" class="btn">Enter</button>
+</div>
+
+<nav><b>sketchFlow</b><a href="#setup">Setup</a><a href="#use">Use</a><a href="#download">Download</a></nav>
+
+<main>
+  <header class="hero">
+    <img class="mascot" src="images/mascot.jpg" alt="Cute cartoon drawing in a bear hood">
+    <h2>Your drawing,<br>done by itself.</h2>
+    <p>An auto-drawing app made for fun, for RelPlay and drawing games.</p>
+    <img src="images/sketch_flow_use_7.jpg" alt="A completed drawing in sketchFlow">
+    <small>The screen after a drawing is complete</small>
+  </header>
+
+  <section id="download" class="card">
+    <dl>
+      <dt>App name</dt><dd>sketchFlow</dd>
+      <dt>Size</dt><dd>17.55 MB</dd>
+      <dt>Developer</dt><dd>Mandal</dd>
+    </dl>
+    <a class="btn wide" href="https://www.mediafire.com/file/9fsez8y6pe2c3x7/sketch_flow.apk/file" target="_blank" rel="noopener">Download APK</a>
+    <p class="note"><b>Message from the developer:</b> This is not a dangerous app. It was made just for fun.</p>
+    <p class="note">The app needs “Display over other apps” and “Accessibility” permissions. Accessibility lets an app view and control your screen, so allow it only if you trust the app.</p>
+  </section>
+
+  <section id="setup">
+    <h3>How to set up</h3>
+    <p>21 steps. Swipe sideways, and tap a photo to enlarge it.</p>
+    <div class="strip" data-prefix="sketch_flow_"></div>
+    <div class="arrows"><button aria-label="Previous">‹</button><button aria-label="Next">›</button></div>
+  </section>
+
+  <section id="use">
+    <h3>How to use</h3>
+    <p>Your first drawing in just 7 steps.</p>
+    <div class="strip" data-prefix="sketch_flow_use_"></div>
+    <div class="arrows"><button aria-label="Previous">‹</button><button aria-label="Next">›</button></div>
+  </section>
+</main>
+
+<footer>sketchFlow, made by Mandal, just for fun.</footer>
+
+<dialog id="viewer"><img alt=""><p></p><button>Close</button></dialog>
+<script src="script.js"></script>
+</body>
+</html>
